@@ -1,0 +1,9 @@
+{
+  "docs": {
+    "type": "http",
+    "url": "https://docs-mcp.10-203-81-2.sslip.io:31443/mcp",
+    "headers": {
+      "Authorization": "Bearer ${GH_TOKEN}"
+    }
+  }
+}
